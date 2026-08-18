@@ -1,0 +1,1356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f9f6;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background-image: url("images/hero-bg3.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: rgb(225, 202, 202);
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+.hero h1,
+.hero p,
+.hero button {
+    position: relative;
+    z-index: 2;
+     margin-top: 20px;
+    padding: 14px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #8f76bd;
+    color: white;
+    transition: 0.3s;
+}
+.hero button:hover {
+    background-color: #43a047;
+    transform: scale(1.05);
+}
+
+/* ROLES */
+.roles {
+    padding: 70px 20px;
+    text-align: center;
+}
+.subtitle {
+    color: #777;
+    margin-top: 10px;
+}
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.role-card {
+    width: 260px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: rgb(229, 223, 247);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-align: left;
+}
+
+.role-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.role-card h4 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.role-card:hover {
+    transform: translateY(-12px);
+    background-color: #dabdf7;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12)
+}
+
+.role-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.card-content {
+    padding: 20px;
+}
+
+.role-card h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.role-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+/* WELLBEING */
+
+/* COMMON SECTION STYLE */
+.well-row {
+    width: 100%;             
+    padding: 70px 60px;       
+    text-align: left;  
+    padding-left: 120px;      
+}
+
+/* HEADINGS */
+.well-row h3 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    font-family: "sofia", sans-serif;
+
+}
+
+.well-row h3,
+.well-row ul {
+    text-align: left;
+}
+/* LIST TEXT */
+.well-row ul li {
+    font-size: 23px;
+    margin-bottom: 12px;
+    list-style: none;
+}
+
+/* LINKS */
+.well-row a {
+    text-decoration: none;
+    color: #43177c;
+}
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* CLEAN TILE */
+.game-card {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;      
+    border-radius: 20px;
+    overflow: hidden;
+
+    background: transparent;
+    box-shadow: 0 8px 20px rgba(0,0,0,1.82);
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* IMAGE */
+.game-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        
+}
+
+/* SOFT HOVER */
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.28);
+}
+
+
+/* Remove underline from anchor */
+.game-card {
+    text-decoration: none;
+}
+
+
+.books-section {
+    width: 100%;
+    padding: 80px 100px;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+/* CONTAINER */
+.book-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* CLICKABLE BOOK */
+.book-card {
+    width: 190px;
+    height: 250px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* BOOK IMAGE */
+.book-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HOVER EFFECT */
+.book-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Landscape yoga cards */
+.yoga-card {
+    width: 260px;      /* wider */
+    height: 160px;     /* shorter */
+    border-radius: 20px;
+    background: #6bb791;
+    padding: 0px;
+}
+
+/* Yoga images */
+.yoga-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;  /* show full pose */
+}
+
+
+/* ===== INDIVIDUAL SECTION CUSTOMIZATION ===== */
+
+.music {
+    background: #e3eafa;
+}
+
+.books-section {
+    background: #faecec;
+}
+
+.yoga-section {
+    background: #e3d9f6;
+}
+
+.games-section {
+    background: #d7e8db;
+}
+
+/* GAME BUTTONS */
+.game-links a {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 18px;
+    background: #4CAF50;
+    color: white;
+    border-radius: 20px;
+    font-size: 16px;
+}
+/* student login */
+.login-body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f2fb;
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    width: 320px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* LOGIN PAGE BACKGROUND */
+.login-body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f2fb;   /* lavender background */
+}
+
+/* LOGIN CARD (a little bigger & softer) */
+.login-box {
+    background: white;
+    padding: 45px;
+    width: 360px;          /* slightly bigger */
+    border-radius: 20px;  /* more curved */
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* SPACE BELOW "Student Login" */
+.login-box h2 {
+    margin-bottom: 30px;  /* important spacing */
+}
+
+/* INPUT BOXES */
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;       /* space between inputs */
+    border-radius: 12px;       /* curved */
+    border: none;
+    background: #e6e1fa;       /* lavender color */
+    font-size: 15px;
+    outline: none;
+}
+
+/* PLACEHOLDER COLOR */
+.login-box input::placeholder {
+    color: #555;
+}
+
+/* LOGIN BUTTON */
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;          /* space below password box */
+    background: #b7a9f5;       /* lavender button */
+    color: #333;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.login-box button:hover {
+    background: #a999f0;
+}
+
+/*student dashboard*/
+
+.dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background:  #b7a9f5;
+    padding: 40px 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+
+    background: transparent;   /* no box look */
+    border: none;              /* remove boundary */
+    border-radius: 6px;
+
+    text-align: left;          /* like sidebar menu */
+    font-size: 15px;
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.sidebar h3 {
+    margin-bottom: 30px;   /* adds space below Student Panel */
+}
+
+.sidebar button:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* Student Panel heading */
+.sidebar h3 {
+    color: white;
+    font-weight: bold;
+}
+
+
+/* Sidebar menu text */
+.sidebar button {
+    color: white;
+    font-weight: bold;
+}
+
+.content {
+    flex: 1;
+    padding: 60px;      /* more space */
+    margin-left: 40px;  /* separation from sidebar */
+    background: #f9f9ff;
+}
+
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+.section-title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+
+/* Remove default link styling from role cards */
+.role-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Also ensure headings inside don't turn blue */
+.role-card h4,
+.role-card p {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Slightly bigger role cards */
+.role-card {
+    width: 280px;        /* was smaller before */
+    transform-origin: center;
+}
+
+/* Center table block */
+.table-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* Attendance table */
+.attendance-table {
+    width: 420px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Table header */
+.attendance-table th {
+    background: #b7a9f5;
+    color: #333;
+    padding: 14px;
+    font-weight: 600;
+}
+
+/* Table cells */
+.attendance-table td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* Last row border fix */
+.attendance-table tr:last-child td {
+    border-bottom: none;
+}
+.performance {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.performance button {
+    margin: 6px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    background: #b7a9f5;
+    cursor: pointer;
+}
+
+/* Mood Checker Card */
+.mood-card {
+    width: 300px;
+    height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 40px auto;          /* center horizontally */
+    background: #e6e1fa;        /* subtle lavender */
+    border-radius: 25px;
+
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+    color: #5a4fb3;             /* darker lavender text */
+
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.mood-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+}
+   
+.graph-container {
+    width: 500px;
+    margin: 40px auto;
+}
+
+
+/* Small back button at top-left */
+.back-btn-top {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    padding: 8px 14px;
+    background: #b7a9f5;     /* same lavender */
+    color: #333;
+
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.back-btn-top:hover {
+    background: #a999f0;
+    transform: translateY(-2px);
+}
+
+/* Common bottom button style */
+.bottom-btn {
+    position: fixed;
+    bottom: 20px;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    border: none;
+}
+
+/* Bottom-left Back button (white) */
+.back-btn {
+    left: 20px;
+    background: white;
+    color: #333;
+}
+
+/* Bottom-right Home button (lavender) */
+.home-btn {
+    right: 20px;
+    background: #b7a9f5;
+    color: #333;
+}
+
+/* Hover effect */
+.bottom-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* FACULTY TOP SECTION */
+.faculty-top {
+    background: #e6e1fa;
+    padding: 50px;
+    text-align: center;
+}
+
+.student-search-box {
+    margin-top: 25px;
+}
+
+.student-search-box input {
+    padding: 12px;
+    width: 240px;
+    border-radius: 10px;
+    border: none;
+    margin-right: 10px;
+}
+
+.student-search-box button {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #b7a9f5;
+    cursor: pointer;
+}
+
+/* FACULTY CONTENT */
+.faculty-content {
+    padding: 60px;
+}
+
+/* EDITABLE INPUTS */
+.faculty-content input {
+    width: 80px;
+    padding: 6px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+    margin: 30px auto;
+    display: block;
+    padding: 12px 30px;
+    background: #b7a9f5;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+/* MOOD SECTION */
+.faculty-mood {
+    margin: 80px 0;
+    text-align: center;
+}
+
+.role-card {
+    display: block;       /* THIS IS CRUCIAL */
+    cursor: pointer;
+}
+
+/* Doctor dashboard layout */
+.doctor-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mood card (same feel as faculty) */
+.mood-card {
+    width: 380px;
+    height: 220px;
+    background: #e6e1ff; /* subtle lavender */
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.mood-card h2 {
+    color: #5a4bb7; /* darker lavender */
+    text-align: center;
+    font-weight: 600;
+}
+
+.mood-card:hover {
+    transform: translateY(-6px);
+}
+/* Language selection page */
+.language-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.language-options {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.language-options button {
+    padding: 14px 30px;
+    border-radius: 14px;
+    border: none;
+    background: #b7a9f5;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.yoga-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pose-name {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #444;
+    text-align: center;
+}
+
+/* CalmBot Floating Button */
+.calmbot {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+
+    background: #b7a9f5; /* lavender */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    z-index: 9999;
+    text-decoration: none;
+}
+
+.calmbot {
+    overflow: hidden; /* THIS IS THE KEY */
+}
+
+.calmbot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* fills the circle */
+}
+
+
+/* Hover effect */
+.calmbot:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(183,169,245,0.8);
+}
+/* Wrapper for text + circle */
+.calmbot-wrapper {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    z-index: 9999;
+}
+
+/* CalmBot text */
+.calmbot-text {
+    background: rgba(183, 169, 245, 0.9);
+    color: #2f256f;
+    padding: 8px 14px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 500;
+
+    opacity: 0;
+    transform: translateX(10px);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+/* Show text on hover */
+.calmbot-wrapper:hover .calmbot-text {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Existing CalmBot circle (unchanged, but ensure these exist) */
+.calmbot {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #b7a9f5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.calmbot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Circle hover */
+.calmbot-wrapper:hover .calmbot {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(183,169,245,0.8);
+}
+.calmbot-wrapper {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    z-index: 9999; /* wrapper on top */
+}
+
+/* TEXT */
+.calmbot-text {
+    position: relative;
+    z-index: 10001; /* text ABOVE circle */
+
+    background: rgba(183, 169, 245, 0.95);
+    color: #2f256f;
+    padding: 8px 14px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 500;
+
+    opacity: 0;
+    transform: translateX(10px);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+/* CIRCLE */
+.calmbot {
+    position: relative;
+    z-index: 10000; /* BELOW text */
+
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #b7a9f5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.calmbot-text {
+    margin-right: 6px;
+}
+/* CalmBot assistant container */
+.calmbot-assistant {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    text-decoration: none;
+    z-index: 9999;
+}
+
+/* CalmBot text */
+.calmbot-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6b5fb5; /* darker lavender */
+    letter-spacing: 0.3px;
+
+    transition: color 0.25s ease;
+}
+
+/* CalmBot icon */
+.calmbot-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: #ffffff;
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.25),
+        0 0 0 6px rgba(183, 169, 245, 0.25);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.calmbot-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Hover effects */
+.calmbot-assistant:hover .calmbot-label {
+    color: #080808;
+}
+
+.calmbot-assistant:hover .calmbot-icon {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.25);
+}
+/* CalmBot text base */
+.calmbot-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000; /* BLACK */
+
+    letter-spacing: 0.4px;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+
+/* underline effect (hidden by default) */
+
+
+/* hover only on TEXT */
+.calmbot-label:hover {
+    opacity: 0.85;
+    transform: translateY(-5px);
+}
+
+
+.calmbot-label:hover::after {
+    width: 100%;
+}
+/* CalmBot text */
+.calmbot-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000;
+
+    letter-spacing: 0.4px;
+
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Zoom-in effect on text hover */
+.calmbot-label:hover {
+    transform: scale(1.12); /* gentle zoom */
+    opacity: 0.9;
+}
+
+.calmbot-label {
+    transform-origin: center;
+}
+
+/* CalmBot icon base */
+.calmbot-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: #ffffff;
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.25),
+        0 0 0 6px rgba(183, 169, 245, 0.25);
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Zoom-in effect on icon hover */
+.calmbot-icon:hover {
+    transform: scale(1.12); /* SAME zoom level as text */
+    box-shadow:
+        0 16px 35px rgba(0, 0, 0, 0.3),
+        0 0 0 8px rgba(183, 169, 245, 0.35);
+}
+.calmbot-assistant:hover .calmbot-icon {
+    transform: scale(1.12);
+}
+
+
+/* ===============================
+   MOBILE RESPONSIVENESS
+   =============================== */
+@media (max-width: 768px) {
+
+    /* HERO SECTION */
+    .hero h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .hero p {
+        font-size: 16px;
+        padding: 0 12px;
+    }
+
+    .hero button {
+        width: 80%;
+        max-width: 280px;
+    }
+
+    /* ROLE CARDS */
+    .card-container {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .role-card {
+        width: 90%;
+        max-width: 360px;
+    }
+
+    /* WELLBEING SECTIONS */
+    .well-row {
+        padding: 20px 14px;
+        text-align: left;
+    }
+
+    /* BOOKS / YOGA / GAMES GRID */
+    .book-icons,
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    /* DASHBOARD TABLES */
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    /* LOGIN CARDS */
+    .login-card {
+        width: 90%;
+        padding: 24px;
+    }
+
+    /* SIDEBAR (Student / Faculty) */
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    /* CALMBOT */
+    .calmbot-assistant {
+        bottom: 16px;
+        right: 16px;
+    }
+
+    .calmbot-icon {
+        width: 52px;
+        height: 52px;
+    }
+}
+
+html, body {
+    overflow-x: hidden;
+}
+.table-wrapper {
+    overflow-x: auto;
+}
+
+a, button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ===============================
+   MOBILE FIX FOR DASHBOARD
+   =============================== */
+@media (max-width: 768px) {
+
+    /* Page layout: stack instead of side-by-side */
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    /* Sidebar becomes top bar */
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    /* Sidebar text spacing */
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .sidebar button,
+    .sidebar a {
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    /* Main content takes full width */
+    .main-content {
+        width: 100%;
+        padding: 20px 12px;
+    }
+
+    /* Attendance / Marks cards */
+    .attendance-card,
+    .marks-card {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    /* Center headings */
+    .main-content h1,
+    .main-content h2 {
+        text-align: center;
+    }
+
+    /* Home button positioning */
+    .home-btn {
+        position: fixed;
+        bottom: 16px;
+        right: 16px;
+    }
+
+
+
+
+/* ==============================================
+   CALM BOT STYLES (Paste at bottom of style.css)
+   ============================================== */
+
+/* 1. Floating Button */
+#calm-trigger-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #8da399; /* Sage Green matching your theme */
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 9999;
+    transition: transform 0.2s;
+}
+#calm-trigger-btn:hover { transform: scale(1.05); }
+
+/* 2. Full Screen Overlay */
+#calm-overlay {
+    display: none; /* Hidden by default */
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: #f4f9f6;
+    z-index: 10000;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-calm-btn {
+    position: absolute;
+    top: 20px; right: 30px;
+    background: transparent;
+    border: 2px solid #8da399;
+    color: #8da399;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* 3. Chat Box Design */
+.calm-content {
+    width: 90%; max-width: 450px;
+    height: 80vh;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.calm-header {
+    background: #8da399;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.chat-window {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Messages */
+.message {
+    max-width: 80%;
+    padding: 12px 16px;
+    border-radius: 18px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+.bot-msg { background: #e9ecef; align-self: flex-start; border-bottom-left-radius: 4px; color: #333; }
+.user-msg { background: #8da399; color: white; align-self: flex-end; border-bottom-right-radius: 4px; }
+
+/* Input Area */
+.input-area {
+    padding: 15px;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 10px;
+}
+.input-area input { flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 25px; outline: none; }
+.send-btn { background: #8da399; color: white; border: none; padding: 10px 20px; border-radius: 25px; cursor: pointer; }
+
+/* Options Buttons */
+.options-container { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+.option-btn { background: white; border: 1px solid #8da399; color: #8da399; padding: 6px 14px; border-radius: 15px; cursor: pointer; font-size: 0.9em;}
+.option-btn:hover { background: #8da399; color: white; }
+
+/* 4. Breathing Animation */
+#breathing-layer {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(255,255,255,0.98);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10001;
+}
+.circle {
+    width: 120px; height: 120px;
+    background-color: #8da399;
+    border-radius: 50%;
+    margin-bottom: 30px;
+    animation: breathe 8s infinite ease-in-out;
+}
+@keyframes breathe {
+    0%, 100% { transform: scale(1); opacity: 0.8; }
+    50% { transform: scale(2.2); opacity: 0.4; }
+}
+.instruction-text { font-size: 1.5em; color: #8da399; font-weight: bold; margin-bottom: 20px;}
+.stop-breath-btn { padding: 10px 25px; border: 1px solid #ccc; background: white; border-radius: 25px; cursor: pointer; font-size: 1rem;}
+
+
+
+}
+
+/* --- CALMBOT FINAL STYLES --- */
+.bot-window {
+    display: none;
+    position: fixed;
+    bottom: 100px;
+    right: 25px;
+    width: 320px;       /* थोड़ा चौड़ा किया है ताकि बटन फिट आएं */
+    height: 450px;      /* हाइट बढ़ाई है */
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 10000;
+    flex-direction: column;
+    border: 2px solid #b7a9f5;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.bot-header {
+    background: #b7a9f5;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-btn { cursor: pointer; font-size: 18px; }
+
+.bot-body {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f4f9f6;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.bot-options {
+    padding: 10px;
+    background: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 बटन एक लाइन में */
+    gap: 8px;
+    border-top: 1px solid #eee;
+}
+
+.bot-options button {
+    padding: 10px;
+    border: none;
+    background: #e6e1fa;
+    color: #333;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+.bot-options button:hover {
+    background: #b7a9f5;
+    color: white;
+}

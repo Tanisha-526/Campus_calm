@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Faculty Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== TOP LAVENDER SECTION ===== -->
+<section class="faculty-top">
+    <h2>Faculty Panel</h2>
+
+    <div class="student-search-box">
+ 
+        <input type="text" id="studentId" placeholder="Enter Student ID">
+
+        <button onclick="loadStudent()">View Student</button>
+    </div>
+</section>
+
+<!-- ===== STUDENT DATA ===== -->
+<section class="faculty-content" id="studentData" style="display:none;">
+
+    <!-- ATTENDANCE -->
+    <h2 class="section-title">Attendance</h2>
+    <div class="table-wrapper">
+        <table class="attendance-table">
+            <tr>
+                <th>Subject</th>
+                <th>Attendance (%)</th>
+            </tr>
+            <tr>
+                <td>Maths</td>
+                <td><input type="number" id="fac-att-maths" value="82"></td>
+            </tr>
+            <tr>
+                <td>Physics</td>
+                <td><input type="number" id="fac-att-physics" value="75"></td>
+            </tr>
+            <tr>
+                <td>Computer</td>
+                <td><input type="number" id="fac-att-computer" value="90"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- MARKS -->
+    <h2 class="section-title">Marks</h2>
+    <div class="table-wrapper">
+        <table class="attendance-table">
+            <tr>
+                <th>Subject</th>
+                <th>Mid Term</th>
+                <th>End Term</th>
+            </tr>
+            <tr>
+                <td>Maths</td>
+                <td><input type="number" id="fac-mid-maths" value="78"></td>
+                <td><input type="number" id="fac-end-maths" value="85"></td>
+            </tr>
+            <tr>
+                <td>Physics</td>
+                <td><input type="number" id="fac-mid-physics" value="72"></td>
+                <td><input type="number" id="fac-end-physics" value="80"></td>
+            </tr>
+            <tr>
+                <td>Computer</td>
+                <td><input type="number" id="fac-mid-computer" value="88"></td>
+                <td><input type="number" id="fac-end-computer" value="92"></td>
+            </tr>
+        </table>
+    </div>
+
+ 
+        <button class="save-btn" onclick="saveStudentData()">Save Changes</button>
+
+
+</section>
+
+<!-- ===== MOOD CHECKER ===== -->
+<section class="faculty-mood">
+    <a href="https://script.google.com/macros/s/AKfycbxlQmh0sNO84RTib2b75JVCIEQLf4wKdrSxBXmtExW8bghCWdVULyy1CGQw7YDhOb_pLg/exec" target="_blank" class="mood-card">
+        Find how the student is feeling
+    </a>
+</section>
+
+<!-- Bottom navigation -->
+<button class="bottom-btn back-btn" onclick="goToFacultyLogin()">Back</button>
+<button class="bottom-btn home-btn" onclick="goToHome()">Home</button>
+
+<script src="script.js"></script>
+</body>
+</html>
